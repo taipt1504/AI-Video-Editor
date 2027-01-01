@@ -1,0 +1,12 @@
+{
+  "thoi-su":    {"giong": ["Mai Anh", "Minh Đức", "Thùy Dung"], "nhac": "ban-tin", "chuyen": "gio", "nghi": 0.5},
+  "phan-tich":  {"giong": ["Hải Đăng", "Ngọc Huyền", "Quốc Tuấn"], "nhac": "nghiem", "chuyen": "gio", "nghi": 0.7},
+  "phong-su":   {"giong": ["Thiện Minh", "Ngọc Linh", "Thục Đoan"], "nhac": "nghiem", "chuyen": "khong", "nghi": 1.1},
+  "ky-thuat":   {"giong": ["Phạm Tuyên", "Ngọc Huyền", "Xuân Vĩnh"], "nhac": "cong-nghe", "chuyen": "tach", "nghi": 0.8},
+  "giai-thich": {"giong": ["Trúc Ly", "Hải Đăng", "Đoan Trang"], "nhac": "nhe", "chuyen": "gio", "nghi": 0.6},
+  "so-lieu":    {"giong": ["Đoan Trang", "Quốc Tuấn", "Mai Anh"], "nhac": "cong-nghe", "chuyen": "tach", "nghi": 0.8},
+  "huong-dan":  {"giong": ["Ngọc Huyền", "Xuân Vĩnh", "Trúc Ly"], "nhac": "nhe", "chuyen": "tach", "nghi": 0.9},
+  "gioi-thieu": {"giong": ["Hải Đăng", "Trúc Ly", "Adam"], "nhac": "hung-khoi", "chuyen": "gio", "nghi": 0.4},
+  "hai-huoc":   {"giong": ["Adam bựa", "Trúc Ly", "Adam"], "nhac": "di-dom", "chuyen": "bup", "nghi": 0.7},
+  "ke-chuyen":  {"giong": ["Thiền Tâm Đức", "Quỳnh Anh", "Thái Sơn", "Mỹ Duyên"], "nhac": "am-ap", "chuyen": "khong", "nghi": 1.0}
+}
